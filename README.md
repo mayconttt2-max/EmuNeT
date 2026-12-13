@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="EmuNeT_%20Nostalgia%20PlayStation%20em%20Neon%20.png" width="100%">
+</p>
+
 # 🎮 EmuNeT
 
 **Sua central de jogos retrô para PC!**
