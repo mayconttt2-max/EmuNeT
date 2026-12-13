@@ -37,4 +37,5 @@ EmuNeT_Portatil/
 
 **EmuNeT Beta v1.0.0**
 
-Esta é uma versão
+Esta é uma versão teste ( contém bugs )
+aguarde as proximas Atualizações
